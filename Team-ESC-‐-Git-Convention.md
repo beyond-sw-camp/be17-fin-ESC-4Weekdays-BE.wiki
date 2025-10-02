@@ -7,7 +7,6 @@
 - 최종 제출/배포용 브랜치
 - 항상 안정화된 코드만 존재
 - 개발 브랜치(develop)가 준비되면 main에 merge
-- 필요 시 버전 태그(tag) 생성 (예: `v1.0.0`)
 
 ### develop
 - 개발이 모이는 브랜치
@@ -51,7 +50,7 @@ git push origin feat/member
 **5. GitHub에서 PR 생성 (feat/member → develop)**
 - 코드 리뷰 → 승인 후 merge
 
-![img.png](img.png)
+<img width="558" height="202" alt="Image" src="https://github.com/user-attachments/assets/008e0af9-fb49-46d4-94f0-44e929311d23" />
 
 ### 제출/배포
 
