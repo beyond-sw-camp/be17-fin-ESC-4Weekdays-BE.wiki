@@ -6,7 +6,7 @@
 ### main
 - 최종 제출/배포용 브랜치
 - 항상 안정화된 코드만 존재
-- 개발 브랜치(develop)가 준비되면 main에 merge
+- 개발 브랜치(예: develop)가 준비되면 main에 merge
 
 ### develop
 - 개발이 모이는 브랜치
