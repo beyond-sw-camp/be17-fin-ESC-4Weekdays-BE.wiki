@@ -6,16 +6,16 @@
 ### main
 - 최종 제출/배포용 브랜치
 - 항상 안정화된 코드만 존재
-- 개발 브랜치(예: develop)가 준비되면 main에 merge
+- 개발 브랜치(dev)가 준비되면 main에 merge
 
-### develop
+### dev
 - 개발이 모이는 브랜치
 - 각 작업 브랜치에서 작업 완료 후 merge 대상
 - 팀이 공동으로 사용하는 기본 개발 브랜치
 
 ### <커밋 컨벤션>/<작업 내용>
 - 개별 기능 개발 브랜치
-- `develop`에서 분기하여 작업 후, 다시 `develop`에 merge
+- `dev`에서 분기하여 작업 후, 다시 `dev`에 merge
 - 네이밍 규칙: `<커밋 컨벤션>/<작업 내용>` 또는 `<커밋 컨벤션>/<작업 내용>`
     - 예: `feat/member-api`, `refactor/member-service`, `fix/login-bug`, `docs/api-spec`, `chore/dependency-update` 등
 
@@ -25,7 +25,7 @@
 
 ### 기능 개발
 
-**1. 최신 develop 브랜치 동기화**
+**1. 최신 dev 브랜치 동기화**
 ```text
 git checkout dev
 git pull origin dev
@@ -47,14 +47,14 @@ git commit -m "feat: add member entity"
 git push origin feat/member
 ```
 
-**5. GitHub에서 PR 생성 (feat/member → develop)**
+**5. GitHub에서 PR 생성 (feat/member → dev)**
 - 코드 리뷰 → 승인 후 merge
 
 <img width="558" height="202" alt="Image" src="https://github.com/user-attachments/assets/008e0af9-fb49-46d4-94f0-44e929311d23" />
 
 ### 제출/배포
 
-**1. develop 최신화**
+**1. dev 최신화**
 ```text
 git checkout dev
 git pull origin dev
@@ -104,6 +104,6 @@ feat: 회원가입 api 구현
 
 ## 4. Pull Request 규칙
 
-- PR은 반드시 **develop**을 대상으로 한다.
+- PR은 반드시 **dev**을 대상으로 한다.
 - 팀원 최소 n명 이상 리뷰 승인 후 merge.
 - 가능하다면 작은 단위로 PR을 생성하여 리뷰 부담을 줄인다.
