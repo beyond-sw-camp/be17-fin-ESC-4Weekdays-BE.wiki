@@ -27,13 +27,13 @@
 
 **1. 최신 develop 브랜치 동기화**
 ```text
-git checkout develop
-git pull origin develop
+git checkout dev
+git pull origin dev
 ```
 
 **2. 작업 브랜치 생성**
 ```text
-git checkout -b feat/member develop
+git checkout -b feat/member dev
 ```
 
 **3. 작업 및 커밋 반복**
@@ -56,14 +56,14 @@ git push origin feat/member
 
 **1. develop 최신화**
 ```text
-git checkout develop
-git pull origin develop
+git checkout dev
+git pull origin dev
 ```
 
 **2. main으로 merge**
 ```text
 git checkout main
-git merge develop
+git merge dev
 git push origin main
 ```
 
