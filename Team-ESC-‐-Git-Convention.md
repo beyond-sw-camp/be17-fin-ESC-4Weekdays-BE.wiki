@@ -109,7 +109,11 @@ feat: 회원가입 api 구현
 - 팀원 최소 n명 이상 리뷰 승인 후 merge.
 - 가능하다면 작은 단위로 PR을 생성하여 리뷰 부담을 줄인다.
 
-### 4-2) 코드 리뷰 후 PR을 변경하는 방법
+### 4-2) 코드 리뷰 방법
+코드 리뷰는 해당 PR로 들어가서 변경된 코드를 보고 코멘트/승인/수정 요청 하시면됩니다. 
+<img width="1387" height="636" alt="Image" src="https://github.com/user-attachments/assets/06a11748-d27d-403c-b9f1-3a480e53c167" />
+
+### 4-3) 코드 리뷰 후 PR을 변경하는 방법
 
 다른 작업 없이 해당 branch로 이동해서 수정 후 commit 하면 자동적으로 PR이 변경됩니다.
 ```text
