@@ -104,6 +104,16 @@ feat: 회원가입 api 구현
 
 ## 4. Pull Request 규칙
 
+### 4-1) PR 기본
 - PR은 반드시 **dev**을 대상으로 한다.
 - 팀원 최소 n명 이상 리뷰 승인 후 merge.
 - 가능하다면 작은 단위로 PR을 생성하여 리뷰 부담을 줄인다.
+
+### 4-2) 코드 리뷰 후 PR을 변경하는 방법
+
+다른 작업 없이 해당 branch로 이동해서 수정 후 commit 하면 자동적으로 PR이 변경됩니다.
+```text
+git add .
+git commit -m "<커밋 메시지>"
+git push origin <해당 브랜치 명>
+```
