@@ -111,7 +111,7 @@ feat: 회원가입 api 구현
 
 ### 4-2) 코드 리뷰 방법
 코드 리뷰는 해당 PR로 들어가서 변경된 코드를 보고 코멘트/승인/수정 요청 하시면됩니다. 
-<img width="1000" height="300" alt="Image" src="https://github.com/user-attachments/assets/06a11748-d27d-403c-b9f1-3a480e53c167" />
+<img width="900" height="350" alt="Image" src="https://github.com/user-attachments/assets/06a11748-d27d-403c-b9f1-3a480e53c167" />
 
 ### 4-3) 코드 리뷰 후 PR을 변경하는 방법
 
