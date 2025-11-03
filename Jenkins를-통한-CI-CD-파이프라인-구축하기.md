@@ -96,7 +96,7 @@
 │ fourweekdays-jenkins      │            │ longhorn-system           │
 ├───────────────────────────┤            ├───────────────────────────┤
 │ Jenkins Master            │            │ Distributed Storage       │
-│ Kaniko 동적 Agent Pods     │            │ - PV/PVC MariaDB          │
+│ Kaniko 동적 Agent Pods    │            │ - PV/PVC MariaDB          │
 │  • Gradle                 │            │                           │
 │  • Node.js                │            │                           │
 │  • Kaniko                 │            │                           │
