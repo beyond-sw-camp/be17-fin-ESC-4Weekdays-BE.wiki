@@ -7,7 +7,7 @@
 - [WBS](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-BE/wiki/WBS)
 - [ERD](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-BE/wiki/ERD)
 - [요구사항 명세서](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-BE/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
-- [화면 설계서 피그마 링크](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-FE/wiki/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%84%9C-%ED%94%BC%EA%B7%B8%EB%A7%88-%EB%A7%81%ED%81%AC)
+- [화면 설계서 피그마 링크](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-BE/wiki/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%84%9C-%ED%94%BC%EA%B7%B8%EB%A7%88-%EB%A7%81%ED%81%AC)
 - [시스템 아키텍처](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-BE/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
 ## 2. Backend
