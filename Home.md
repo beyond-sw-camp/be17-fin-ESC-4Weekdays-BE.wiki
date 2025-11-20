@@ -21,3 +21,6 @@
 
 - [Jenkins CI/CD 파이프라인 구축하기](https://github.com/beyond-sw-camp/be17-fin-ESC-4Weekdays-BE/wiki/Jenkins%EB%A5%BC-%ED%86%B5%ED%95%9C-CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 
+## 5. 보안
+- [snort 활용 해 IDS 구성하기]
+
